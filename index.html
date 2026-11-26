@@ -5,19 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LOOTAVA – Underground Shelter, PvP Duels &amp; Vault Raids</title>
 <link rel="canonical" href="https://lootava.com/">
-<meta name="description" content="Lootava is a free mobile game: rebuild an underground shelter with Rex, rescue 12 survivors, win 60-second 1v1 online Core Duels with SURGE super powers, and raid player-built trap vaults. Closed beta on Android and iPhone.">
+<meta name="description" content="Lootava is a free mobile game: rebuild an underground shelter with Rex, rescue 12 survivors, win 60-second 1v1 online Core Duels with SURGE super powers, and raid player-built trap vaults. Free on Android and iPhone.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lootava.com/">
 <meta property="og:title" content="LOOTAVA – Underground Shelter, PvP Duels &amp; Vault Raids">
 <meta property="og:site_name" content="LOOTAVA">
-<meta property="og:description" content="Underground base building, 60-second 1v1 Core Duels with 12 SURGE super powers, and player-built Vault Raids. Closed beta on Android and iPhone.">
+<meta property="og:description" content="Underground base building, 60-second 1v1 Core Duels with 12 SURGE super powers, and player-built Vault Raids. Free on Android and iPhone.">
 <meta property="og:image" content="https://lootava.com/img/title.jpg">
 <meta property="og:image:width" content="1920">
 <meta property="og:image:height" content="1080">
 <meta property="og:image:alt" content="Lootava title screen: Rex holding the glowing Core">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="LOOTAVA – Underground Shelter, PvP Duels &amp; Vault Raids">
-<meta name="twitter:description" content="Free mobile game: build a shelter, win 60-second 1v1 Core Duels with super powers, raid player-built vaults. Closed beta on Android and iPhone.">
+<meta name="twitter:description" content="Free mobile game: build a shelter, win 60-second 1v1 Core Duels with super powers, raid player-built vaults. Free on Android and iPhone.">
 <meta name="twitter:image" content="https://lootava.com/img/title.jpg">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
 <meta name="theme-color" content="#0f0d0c">
@@ -44,7 +44,8 @@
    },
    "sameAs": [
     "https://discord.gg/HSj5ytP468",
-    "https://play.google.com/store/apps/details?id=com.lootava.game"
+    "https://play.google.com/store/apps/details?id=com.lootava.game",
+    "https://apps.apple.com/app/id6833295223"
    ]
   },
   {
@@ -96,11 +97,11 @@
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "USD",
-    "availability": "https://schema.org/LimitedAvailability",
-    "url": "https://lootava.com/beta/"
+    "availability": "https://schema.org/InStock",
+    "url": "https://lootava.com/#play"
    },
    "installUrl": "https://play.google.com/store/apps/details?id=com.lootava.game",
-   "downloadUrl": "https://play.google.com/store/apps/details?id=com.lootava.game",
+   "downloadUrl": ["https://play.google.com/store/apps/details?id=com.lootava.game", "https://apps.apple.com/app/id6833295223"],
    "author": {
     "@id": "https://lootava.com/#org"
    },
@@ -149,15 +150,15 @@
      "name": "Is Lootava free to play?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Lootava is free to play. Optional rewarded ads and an in-game shop sell Cores and time skips, like finishing an upgrade early or refilling lockpicks. Nothing you buy changes weapons, speed or shot power in a duel."
+      "text": "Yes. Lootava is free to play. Optional rewarded ads and an in-game shop sell Cores, the premium currency, which you can spend on finishing upgrades early, refilling lockpicks or Training Manuals. Nothing you buy changes weapons, speed or shot power in a duel."
      }
     },
     {
      "@type": "Question",
-     "name": "How do I play the Android beta?",
+     "name": "Where can I download Lootava?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Open lootava.com/beta, join the tester Google Group, tap Become a tester on Google Play, then install Lootava. Use the same Google account for all three steps. There is no invite and no waiting."
+      "text": "Lootava is free on Google Play for Android and on the App Store for iPhone. It launches first in the United States, Canada, Australia and the Philippines, and more countries are coming soon."
      }
     },
     {
@@ -165,7 +166,7 @@
      "name": "Is Lootava on iPhone?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, in testing. The iPhone beta runs on TestFlight with a first group of testers. Join the iPhone list at lootava.com/beta and we will send you a TestFlight invite. Android and iPhone players meet in the same online duels."
+      "text": "Yes. Lootava is free on the App Store for iPhone and on Google Play for Android. Android and iPhone players meet in the same online duels."
      }
     },
     {
@@ -202,10 +203,10 @@
     },
     {
      "@type": "Question",
-     "name": "Is Lootava pay-to-win?",
+     "name": "What can Cores buy?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Weapons and power-up boxes work the same for everyone, and SURGE charges only by playing the match. Fighter levels add a small SURGE bonus and are earned mostly by playing: base work, expeditions and duels. Traps and vault rooms are earned, never sold, and premium currency (Cores) cannot be stolen in raids."
+      "text": "Cores are Lootava's only premium currency. You can spend them to finish upgrades early, refill lockpicks or level up fighters faster with Training Manuals. In a duel, weapons and power-up boxes work the same for everyone and SURGE charges only by playing the match; a fighter's level adds a small SURGE bonus. Traps and vault rooms are earned, never sold, and Cores cannot be stolen in raids."
      }
     },
     {
@@ -364,6 +365,7 @@
   .beta { text-align: center; }
   .beta .box { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 56px 24px; }
   .beta .lead { margin: 0 auto 28px; }
+  .btn .st { width: 20px; height: 20px; flex: none; }
   .beta .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 
   footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
@@ -414,7 +416,7 @@
     </ul>
     <div class="right">
       <a class="btn btn-discord" href="https://discord.gg/HSj5ytP468" target="_blank" rel="noopener" aria-label="Join our Discord"><svg class="dc" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37A19.8 19.8 0 0 0 15.4 2.8a13.7 13.7 0 0 0-.63 1.29 18.4 18.4 0 0 0-5.5 0A12.6 12.6 0 0 0 8.63 2.8a19.7 19.7 0 0 0-4.93 1.57C.59 9.05-.26 13.6.17 18.1a19.9 19.9 0 0 0 6.04 3.05 14.6 14.6 0 0 0 1.29-2.1 12.9 12.9 0 0 1-2.04-.98l.5-.39a14.2 14.2 0 0 0 12.1 0l.5.39c-.65.39-1.33.71-2.04.98.37.74.8 1.44 1.29 2.1a19.8 19.8 0 0 0 6.05-3.05c.5-5.22-.86-9.73-3.54-13.73ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.2 0 2.17 1.09 2.15 2.42 0 1.34-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.2 0 2.17 1.09 2.15 2.42 0 1.34-.94 2.42-2.15 2.42Z"/></svg></a>
-      <a class="btn btn-primary" href="/beta/">Join the beta</a>
+      <a class="btn btn-primary" href="#play">Play free</a>
     </div>
   </div>
 </nav>
@@ -428,11 +430,11 @@
     <h1>Dig deep. Rescue survivors. <span>Win the Core.</span></h1>
     <p>Bring an abandoned bunker back to life with Rex, find 11 more survivors, and take them into fast 1v1 Core Duels online. Every fighter brings a SURGE super power of their own.</p>
     <div class="actions">
-      <a class="btn btn-primary" href="/beta/">Join the free beta</a>
+      <a class="btn btn-primary store" href="https://play.google.com/store/apps/details?id=com.lootava.game" target="_blank" rel="noopener"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5Zm11.4 10.9L6.6 21.6l11.6-6.6-2.8-1.6Zm0-2.8 2.8-1.6L6.6 2.4l8.8 8.2Zm3.8-1-3 1.7 3 1.7 1.8-1c.8-.5.8-1.4 0-1.9l-1.8-.5Z"/></svg> Google Play</a>
+      <a class="btn btn-primary store" href="https://apps.apple.com/app/id6833295223" target="_blank" rel="noopener"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 1.5h10A1.5 1.5 0 0 1 18.5 3v18a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 21V3A1.5 1.5 0 0 1 7 1.5Zm.5 3v14h9v-14h-9Zm4.5 15.2a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8Z"/></svg> App Store</a>
       <a class="btn btn-ghost" href="#surge">&#9654;&nbsp; Watch SURGE</a>
-      <a class="btn btn-discord" href="https://discord.gg/HSj5ytP468" target="_blank" rel="noopener"><svg class="dc" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37A19.8 19.8 0 0 0 15.4 2.8a13.7 13.7 0 0 0-.63 1.29 18.4 18.4 0 0 0-5.5 0A12.6 12.6 0 0 0 8.63 2.8a19.7 19.7 0 0 0-4.93 1.57C.59 9.05-.26 13.6.17 18.1a19.9 19.9 0 0 0 6.04 3.05 14.6 14.6 0 0 0 1.29-2.1 12.9 12.9 0 0 1-2.04-.98l.5-.39a14.2 14.2 0 0 0 12.1 0l.5.39c-.65.39-1.33.71-2.04.98.37.74.8 1.44 1.29 2.1a19.8 19.8 0 0 0 6.05-3.05c.5-5.22-.86-9.73-3.54-13.73ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.2 0 2.17 1.09 2.15 2.42 0 1.34-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.2 0 2.17 1.09 2.15 2.42 0 1.34-.94 2.42-2.15 2.42Z"/></svg> Discord</a>
     </div>
-    <div class="meta">Free to play · Closed beta on Android &amp; iPhone · Cross-platform online duels</div>
+    <div class="meta">Free on Android &amp; iPhone · Cross-platform online duels</div>
   </div></div>
 </header>
 
@@ -659,7 +661,7 @@
       <div>
         <p class="eyebrow" style="color:#9aa3ff">Community</p>
         <h2>Join us on Discord</h2>
-        <p class="lead">Follow development, get beta news first, report bugs and find rivals for room-code duels.</p>
+        <p class="lead">Follow development, get update news first, report bugs and find rivals for room-code duels.</p>
       </div>
       <a class="btn btn-discord" href="https://discord.gg/HSj5ytP468" target="_blank" rel="noopener"><svg class="dc" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37A19.8 19.8 0 0 0 15.4 2.8a13.7 13.7 0 0 0-.63 1.29 18.4 18.4 0 0 0-5.5 0A12.6 12.6 0 0 0 8.63 2.8a19.7 19.7 0 0 0-4.93 1.57C.59 9.05-.26 13.6.17 18.1a19.9 19.9 0 0 0 6.04 3.05 14.6 14.6 0 0 0 1.29-2.1 12.9 12.9 0 0 1-2.04-.98l.5-.39a14.2 14.2 0 0 0 12.1 0l.5.39c-.65.39-1.33.71-2.04.98.37.74.8 1.44 1.29 2.1a19.8 19.8 0 0 0 6.05-3.05c.5-5.22-.86-9.73-3.54-13.73ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.2 0 2.17 1.09 2.15 2.42 0 1.34-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.2 0 2.17 1.09 2.15 2.42 0 1.34-.94 2.42-2.15 2.42Z"/></svg> Join the Discord</a>
     </div>
@@ -672,29 +674,29 @@
       <h2>Questions about Lootava</h2>
       <div class="faq">
         <details><summary>What is Lootava?</summary><p>Lootava is a free 2D mobile game by BDATLAS LLC. You rebuild an underground shelter with Rex, rescue 12 survivors, fight 60-second 1v1 online Core Duels with power-ups, and raid trap-filled vaults that other players built.</p></details>
-        <details><summary>Is Lootava free to play?</summary><p>Yes. Lootava is free to play. Optional rewarded ads and an in-game shop sell Cores and time skips, like finishing an upgrade early or refilling lockpicks. Nothing you buy changes weapons, speed or shot power in a duel.</p></details>
-        <details><summary>How do I play the Android beta?</summary><p>Open lootava.com/beta, join the tester Google Group, tap Become a tester on Google Play, then install Lootava. Use the same Google account for all three steps. There is no invite and no waiting.</p></details>
-        <details><summary>Is Lootava on iPhone?</summary><p>Yes, in testing. The iPhone beta runs on TestFlight with a first group of testers. Join the iPhone list at lootava.com/beta and we will send you a TestFlight invite. Android and iPhone players meet in the same online duels.</p></details>
+        <details><summary>Is Lootava free to play?</summary><p>Yes. Lootava is free to play. Optional rewarded ads and an in-game shop sell Cores, the premium currency, which you can spend on finishing upgrades early, refilling lockpicks or Training Manuals. Nothing you buy changes weapons, speed or shot power in a duel.</p></details>
+        <details><summary>Where can I download Lootava?</summary><p>Lootava is free on <a href="https://play.google.com/store/apps/details?id=com.lootava.game" target="_blank" rel="noopener">Google Play</a> for Android and on the <a href="https://apps.apple.com/app/id6833295223" target="_blank" rel="noopener">App Store</a> for iPhone. It launches first in the United States, Canada, Australia and the Philippines, and more countries are coming soon.</p></details>
+        <details><summary>Is Lootava on iPhone?</summary><p>Yes. Lootava is free on the App Store for iPhone and on Google Play for Android. Android and iPhone players meet in the same online duels.</p></details>
         <details><summary>What is a Core Duel?</summary><p>A Core Duel is a 60-second real-time 1v1 online match. Both players shoot one glowing Core and try to send it into the other player&#x27;s Reactor. Bullets never hit players, only the Core. Power-up boxes like FREEZE, BIG CORE and SHIELD appear during the match, and each fighter can unleash their own SURGE super power.</p></details>
         <details><summary>What are Vault Raids?</summary><p>Vault Raids are one-tap platformer raids on vaults built by real players. Your rat runs on its own: tap to jump, dodge saws, lasers and crushers, reach the vault and pick the lock to steal Scrap. You also build your own trap room, and you must beat it yourself before it goes live, so every vault can be beaten.</p></details>
         <details><summary>What is SURGE?</summary><p>SURGE is each fighter&#x27;s own super power in a Core Duel. The meter fills during the match and fills faster when you hit the Core. Tap it to unleash a short power, like Atlas&#x27;s Soul Skulls or Bolt&#x27;s Lightning. There are 12 different SURGE powers, and they work in online duels between Android and iPhone.</p></details>
         <details><summary>Do fighters level up?</summary><p>Yes. Fighters earn XP by working in your base, going on expeditions and playing duels. Each card goes from LV 1 to LV 5. A level-up costs Scrap and makes the fighter better at base work, faster on expeditions and gives their SURGE a little more time.</p></details>
-        <details><summary>Is Lootava pay-to-win?</summary><p>No. Weapons and power-up boxes work the same for everyone, and SURGE charges only by playing the match. Fighter levels add a small SURGE bonus and are earned mostly by playing: base work, expeditions and duels. Traps and vault rooms are earned, never sold, and premium currency (Cores) cannot be stolen in raids.</p></details>
+        <details><summary>What can Cores buy?</summary><p>Cores are Lootava&#x27;s only premium currency. You can spend them to finish upgrades early, refill lockpicks or level up fighters faster with Training Manuals. In a duel, weapons and power-up boxes work the same for everyone and SURGE charges only by playing the match; a fighter&#x27;s level adds a small SURGE bonus. Traps and vault rooms are earned, never sold, and Cores cannot be stolen in raids.</p></details>
         <details><summary>Who makes Lootava?</summary><p>Lootava is made by a small independent team, Lootava Games (BDATLAS LLC), based in Miami, Florida. Contact: support@lootava.com.</p></details>
       </div>
     </div>
   </section>
 
-  <!-- Beta -->
-  <section class="beta" id="beta">
+  <!-- Play -->
+  <section class="beta" id="play">
     <div class="wrap">
       <div class="box">
-        <p class="eyebrow">Closed beta · free</p>
+        <p class="eyebrow">Free on Android &amp; iPhone</p>
         <h2>Play Lootava today</h2>
-        <p class="lead">The Android beta is open: join the tester group, opt in on Google Play and start playing in minutes, no invite and no waiting. The iPhone beta runs on TestFlight: join the iPhone list and we will send you an invite.</p>
+        <p class="lead">Download Lootava free and jump into your first Core Duel in minutes. Android and iPhone players meet in the same online duels. Now live in the United States, Canada, Australia and the Philippines, with more countries coming soon.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="/beta/">Join the Android beta</a>
-          <a class="btn btn-ghost" href="/beta/#iphone">Join the iPhone list</a>
+          <a class="btn btn-primary store" href="https://play.google.com/store/apps/details?id=com.lootava.game" target="_blank" rel="noopener"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.5v19l10-9.5L4 2.5Zm11.4 10.9L6.6 21.6l11.6-6.6-2.8-1.6Zm0-2.8 2.8-1.6L6.6 2.4l8.8 8.2Zm3.8-1-3 1.7 3 1.7 1.8-1c.8-.5.8-1.4 0-1.9l-1.8-.5Z"/></svg> Google Play</a>
+      <a class="btn btn-primary store" href="https://apps.apple.com/app/id6833295223" target="_blank" rel="noopener"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 1.5h10A1.5 1.5 0 0 1 18.5 3v18a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 21V3A1.5 1.5 0 0 1 7 1.5Zm.5 3v14h9v-14h-9Zm4.5 15.2a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8Z"/></svg> App Store</a>
           <a class="btn btn-discord" href="https://discord.gg/HSj5ytP468" target="_blank" rel="noopener"><svg class="dc" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37A19.8 19.8 0 0 0 15.4 2.8a13.7 13.7 0 0 0-.63 1.29 18.4 18.4 0 0 0-5.5 0A12.6 12.6 0 0 0 8.63 2.8a19.7 19.7 0 0 0-4.93 1.57C.59 9.05-.26 13.6.17 18.1a19.9 19.9 0 0 0 6.04 3.05 14.6 14.6 0 0 0 1.29-2.1 12.9 12.9 0 0 1-2.04-.98l.5-.39a14.2 14.2 0 0 0 12.1 0l.5.39c-.65.39-1.33.71-2.04.98.37.74.8 1.44 1.29 2.1a19.8 19.8 0 0 0 6.05-3.05c.5-5.22-.86-9.73-3.54-13.73ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.2 0 2.17 1.09 2.15 2.42 0 1.34-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42c1.2 0 2.17 1.09 2.15 2.42 0 1.34-.94 2.42-2.15 2.42Z"/></svg> Discord</a>
           <a class="btn btn-ghost" href="mailto:support@lootava.com">Contact us</a>
         </div>
